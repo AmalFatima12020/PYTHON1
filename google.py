@@ -55,7 +55,7 @@ def data():
 
 # Buttons created AFTER functions
 swap = Button(f, text="Swap Languages", relief=RAISED, command=swaplang)
-swap.place(x=12, y=260, height=40, width=475)
+swap.place(x=12, y=261, height=40, width=475)
 
 b = Button(f, text="translate", relief=RAISED, command=data)
 b.place(x=12, y=305, height=40, width=475)
